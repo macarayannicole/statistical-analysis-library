@@ -1,4 +1,6 @@
-# Statistical Analysis Library
+# StatSnap: The Statistical Analysis Library
+
+> **Instant statistics for any dataset.** From raw numbers to a clear report in a few lines of Python.
 
 A small, dependency-free Python library for basic statistical analysis of numeric datasets. It calculates the mean, median, mode, range, variance, standard deviation, frequency distribution, and quartiles, and can combine everything into one readable report.
 
