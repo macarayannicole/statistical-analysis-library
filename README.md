@@ -15,11 +15,6 @@ A small, dependency-free Python library for basic statistical analysis of numeri
 
 Every analyzer also has `analyze()`, which runs all of its calculations and returns a dictionary.
 
-## Requirements
-
-- Python 3.8 or newer
-- No third-party packages (`pytest` is optional for running tests)
-
 ## Installation
 
 ```bash
@@ -81,7 +76,7 @@ statistical-analysis-library/
 │   ├── distribution.py       # Distribution
 │   ├── summary.py            # StatisticalSummary
 │   └── helpers.py            # parse_numbers, read_csv_column, format_number, ...
-├── tests/                    # unit and integration tests
+├── tests/                # unit and integration tests
 ├── demo.py                   # demonstration script
 ├── pyproject.toml
 ├── requirements.txt
