@@ -15,21 +15,6 @@ A small, dependency-free Python library for basic statistical analysis of numeri
 
 Every analyzer also has `analyze()`, which runs all of its calculations and returns a dictionary.
 
-## Installation
-
-```bash
-git clone https://github.com/<your-group>/statistical-analysis-library.git
-cd statistical-analysis-library
-
-# Recommended: create and activate a virtual environment
-python -m venv .venv
-source .venv/bin/activate        # Windows: .venv\Scripts\activate
-
-pip install -e .                 # optional: installs the package
-```
-
-Using a virtual environment avoids the "externally managed environment" error that some Linux and macOS systems show when installing with the system Python.
-
 You can also use the library without installing it by running Python from the project folder.
 
 ## Quick Start
